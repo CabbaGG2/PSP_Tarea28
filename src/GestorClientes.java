@@ -39,7 +39,6 @@ public class GestorClientes extends Thread{
             } catch (IOException e) {
                 System.out.println("Error cerrando la conexión del cliente: " + e.getMessage());
             }
-            System.out.println("Servidor cerrado");
         }
 
     }
