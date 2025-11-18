@@ -40,6 +40,6 @@ public class GestorClientes extends Thread{
                 System.out.println("Error cerrando la conexión del cliente: " + e.getMessage());
             }
         }
-
+        System.out.println("Esperando nuevos clientes...");
     }
 }

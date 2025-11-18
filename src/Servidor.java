@@ -38,7 +38,6 @@ public class Servidor {
         } catch (IOException e) {
             throw new RuntimeException(e);
         }
-        System.out.println("Servidor cerrado");
     }
 
 }
